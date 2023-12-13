@@ -7,16 +7,29 @@ use:
    ascii-xfr (or any way you like that works) quick.fs to the live interpreter.
 
    Fast as you like; seems to keep up as you ascii-upload.
+```
+```
+Memory dumps
+
+   dumps are enhanced.  Change the code to get a different style/format.
 
    n is 'next' dump (256 bytes) so you can just
-
-   ok rene n
-
+```
+   ok  **rene n**
+```
    And that'll dump part of the dictionary in SRAM.
 
-   Dictionary itself is in flashROM - idk, say, near 0x00007000 or
-   maybe lower (don't remember).
+   Beginners: the **ok** prompt, if shown in documentation is **never typed**
+   by you; it's just the documentation telling you it's a live interpreter
+   prompt.  Commands are often typed on the same line as the **ok** prompt.
 
+   Dictionary itself is in flashROM - idk, say, near 0x0000DF50 and
+
+   you can just:   DDDD 3 + n
+
+   to start dumping near the dictionary (0x0000DF50 or just 0xDF50).
+```
+```
    'BYE' currently says 'stale print' (13 Dec 2023) and you can see
     where in code execution that is, and why it stops responding.
 
