@@ -26,6 +26,8 @@ Memory dumps
    by you; it's just the documentation telling you it's a live interpreter
    prompt.  Commands are often typed on the same line as the 'ok' prompt.
 
+```
+```
    Dictionary itself is in flashROM - possibly near 0x0000DF50 so
 
    you can just:   DDDD 3 + n
