@@ -15,15 +15,18 @@ Memory dumps
 
    n is 'next' dump (256 bytes) so you can just
 ```
+```
    ok  **rene n**
 ```
+```
    And that'll dump part of the dictionary in SRAM.
-
-   Beginners: the **ok** prompt, if shown in documentation is **never typed**
+```
+```
+   Beginners: the 'ok' prompt, if shown in documentation is *never typed*
    by you; it's just the documentation telling you it's a live interpreter
-   prompt.  Commands are often typed on the same line as the **ok** prompt.
+   prompt.  Commands are often typed on the same line as the 'ok' prompt.
 
-   Dictionary itself is in flashROM - idk, say, near 0x0000DF50 and
+   Dictionary itself is in flashROM - possibly near 0x0000DF50 so
 
    you can just:   DDDD 3 + n
 
